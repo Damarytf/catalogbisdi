@@ -73,7 +73,7 @@
                         <iframe src="{{ $settings['maps_embed_url'] }}" width="100%" height="360"
                                 class="rounded-[14px] w-full h-[360px]"
                                 style="border:0;" allowfullscreen="" loading="lazy"
-                                referrerpolicy="no-referrer-when-downgrade"></iframe>
+                                referrerpolicy="strict-origin-when-cross-origin"></iframe>
                     @else
                         <div class="w-full h-[360px] rounded-[14px] flex flex-col items-center justify-center p-6 text-center text-muted"
                              style="background-color: var(--c-elevated);">
